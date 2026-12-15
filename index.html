@@ -4,17 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hey Alexa — Growth & Product Marketing Consultant</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22100%22%20height%3D%22100%22%20viewBox%3D%220%200%20100%20100%22%20aria-hidden%3D%22true%22%3E%3Cg%20transform%3D%22rotate%2814%2052%2060%29%22%20fill%3D%22%23E62E12%22%3E%3Crect%20x%3D%2231%22%20y%3D%2222%22%20width%3D%2211%22%20height%3D%2244%22%20rx%3D%225.5%22/%3E%3Crect%20x%3D%2244%22%20y%3D%2213%22%20width%3D%2211%22%20height%3D%2252%22%20rx%3D%225.5%22/%3E%3Crect%20x%3D%2257%22%20y%3D%2217%22%20width%3D%2211%22%20height%3D%2248%22%20rx%3D%225.5%22/%3E%3Crect%20x%3D%2270%22%20y%3D%2228%22%20width%3D%2211%22%20height%3D%2240%22%20rx%3D%225.5%22/%3E%3Cpath%20d%3D%22M31%2052H81V66C81%2082%2071%2092%2057%2092C45%2092%2039%2087%2033%2078L18%2058C14%2052%2022%2045%2028%2051L31%2054Z%22/%3E%3C/g%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23E62E12%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M17%2033C18%2026%2022%2020%2028%2017%22/%3E%3Cpath%20d%3D%22M7%2030C8%2019%2015%2011%2023%207%22/%3E%3C/g%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://heyalexa.com.au/" />
+  <meta property="og:title" content="Hey Alexa — Growth &amp; Product Marketing Consultant" />
+  <meta property="og:image" content="https://heyalexa.com.au/preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --cream:        #FBF4F7;
+      --cream:        #FFF5F7;
       --dark:         #1A1A1A;
-      --accent:       #C04E72;
-      --accent-light: #F2D5DF;
-      --mid:          #7A6470;
+      --accent:       #C4220A;
+      --accent-light: #FDE4EA;
+      --mid:          #7A4A48;
       --white:        #FFFFFF;
       --card-bg:      #FFFFFF;
     }
@@ -38,10 +44,10 @@
       justify-content: space-between;
       align-items: center;
       padding: 22px 64px;
-      background: rgba(251, 244, 247, 0.90);
+      background: rgba(255, 245, 247, 0.90);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid rgba(192, 78, 114, 0.08);
+      border-bottom: 1px solid rgba(196, 34, 10, 0.08);
     }
 
     .nav-logo { text-decoration: none; }
@@ -189,7 +195,7 @@
     }
     .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 28px rgba(192, 78, 114, 0.32);
+      box-shadow: 0 10px 28px rgba(196, 34, 10, 0.32);
     }
     .btn-primary .arrow { transition: transform 0.2s; }
     .btn-primary:hover .arrow { transform: translateX(4px); }
@@ -236,12 +242,12 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: linear-gradient(160deg, var(--accent-light) 0%, #e8bfcc 100%);
+      background: linear-gradient(160deg, var(--accent-light) 0%, #F7AABB 100%);
     }
     .photo-placeholder-text {
       font-family: 'Playfair Display', serif;
       font-size: 100px;
-      color: rgba(192, 78, 114, 0.3);
+      color: rgba(196, 34, 10, 0.3);
       line-height: 1;
     }
 
@@ -319,11 +325,11 @@
       padding: 52px 44px;
       cursor: default;
       transition: transform 0.25s, box-shadow 0.25s;
-      border: 1px solid rgba(192, 78, 114, 0.07);
+      border: 1px solid rgba(196, 34, 10, 0.07);
     }
     .service-card:hover {
       transform: translateY(-5px);
-      box-shadow: 0 20px 48px rgba(192, 78, 114, 0.1);
+      box-shadow: 0 20px 48px rgba(196, 34, 10, 0.1);
     }
 
     .service-num {
@@ -444,7 +450,7 @@
       background: var(--card-bg);
       border-radius: 28px;
       padding: 44px 36px;
-      border: 1px solid rgba(192, 78, 114, 0.07);
+      border: 1px solid rgba(196, 34, 10, 0.07);
       position: relative;
       overflow: hidden;
     }
@@ -511,7 +517,7 @@
     input, textarea {
       width: 100%;
       padding: 17px 22px;
-      border: 1.5px solid rgba(192, 78, 114, 0.15);
+      border: 1.5px solid rgba(196, 34, 10, 0.15);
       border-radius: 16px;
       font-family: 'Inter', sans-serif;
       font-size: 15px;
@@ -522,7 +528,7 @@
     }
     input:focus, textarea:focus {
       border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(192, 78, 114, 0.1);
+      box-shadow: 0 0 0 3px rgba(196, 34, 10, 0.1);
     }
     input::placeholder, textarea::placeholder { color: rgba(0,0,0,0.32); }
 
@@ -614,10 +620,7 @@
   <!-- ── NAV ─────────────────────────────────────────────── -->
   <nav>
     <a href="#" class="nav-logo">
-      <div class="logo-mark">
-        <div class="logo-bubble"><span>hey...</span></div>
-        <div class="logo-name-text">alexa</div>
-      </div>
+      <svg class="ha-logo" style="display:block" role="img" aria-label="Hey Alexa" width="107" height="46" viewBox="0 0 492 212"><path transform="translate(100 0)" fill="#E62E12" fill-rule="evenodd" d="M0 0h26v38h36V0h26v100H62V62H26v38H0Z"/><path transform="translate(300 0)" fill="#E62E12" fill-rule="evenodd" d="M0 0H30L44 34L58 0H88L57 60V100H31V60Z"/><path transform="translate(200 0)" fill="#E62E12" fill-rule="evenodd" d="M0 0H88V28H30V92H80V120H30V184H88V212H0Z"/><path transform="translate(0 112)" fill="#E62E12" fill-rule="evenodd" d="M28 0H60L88 100H60L56 82H32L28 100H0ZM44 30L37 60H51Z"/><path transform="translate(100 112)" fill="#E62E12" fill-rule="evenodd" d="M0 0H28V76H84V100H0Z"/><path transform="translate(300 112)" fill="#E62E12" fill-rule="evenodd" d="M0 0H31L44 27L57 0H88L61 50L88 100H57L44 73L31 100H0L27 50Z"/><path transform="translate(400 112)" fill="#E62E12" fill-rule="evenodd" d="M28 0H60L88 100H60L56 82H32L28 100H0ZM44 30L37 60H51Z"/><svg x="394" y="0" width="96" height="96" viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(14 52 60)" fill="#E62E12"><rect x="31" y="22" width="11" height="44" rx="5.5"/><rect x="44" y="13" width="11" height="52" rx="5.5"/><rect x="57" y="17" width="11" height="48" rx="5.5"/><rect x="70" y="28" width="11" height="40" rx="5.5"/><path d="M31 52H81V66C81 82 71 92 57 92C45 92 39 87 33 78L18 58C14 52 22 45 28 51L31 54Z"/></g><g fill="none" stroke="#E62E12" stroke-width="5" stroke-linecap="round"><path d="M17 33C18 26 22 20 28 17"/><path d="M7 30C8 19 15 11 23 7"/></g></svg></svg>
     </a>
     <ul class="nav-links">
       <li><a href="#services">Services</a></li>
@@ -765,10 +768,7 @@
   <!-- ── FOOTER ──────────────────────────────────────────────── -->
   <footer>
     <div class="footer-logo">
-      <div class="logo-mark logo-mark-light">
-        <div class="logo-bubble"><span>hey...</span></div>
-        <div class="logo-name-text">alexa</div>
-      </div>
+      <svg class="ha-logo" style="display:block" role="img" aria-label="Hey Alexa" width="130" height="56" viewBox="0 0 492 212"><path transform="translate(100 0)" fill="#F7AABB" fill-rule="evenodd" d="M0 0h26v38h36V0h26v100H62V62H26v38H0Z"/><path transform="translate(300 0)" fill="#F7AABB" fill-rule="evenodd" d="M0 0H30L44 34L58 0H88L57 60V100H31V60Z"/><path transform="translate(200 0)" fill="#F7AABB" fill-rule="evenodd" d="M0 0H88V28H30V92H80V120H30V184H88V212H0Z"/><path transform="translate(0 112)" fill="#F7AABB" fill-rule="evenodd" d="M28 0H60L88 100H60L56 82H32L28 100H0ZM44 30L37 60H51Z"/><path transform="translate(100 112)" fill="#F7AABB" fill-rule="evenodd" d="M0 0H28V76H84V100H0Z"/><path transform="translate(300 112)" fill="#F7AABB" fill-rule="evenodd" d="M0 0H31L44 27L57 0H88L61 50L88 100H57L44 73L31 100H0L27 50Z"/><path transform="translate(400 112)" fill="#F7AABB" fill-rule="evenodd" d="M28 0H60L88 100H60L56 82H32L28 100H0ZM44 30L37 60H51Z"/><svg x="394" y="0" width="96" height="96" viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(14 52 60)" fill="#F7AABB"><rect x="31" y="22" width="11" height="44" rx="5.5"/><rect x="44" y="13" width="11" height="52" rx="5.5"/><rect x="57" y="17" width="11" height="48" rx="5.5"/><rect x="70" y="28" width="11" height="40" rx="5.5"/><path d="M31 52H81V66C81 82 71 92 57 92C45 92 39 87 33 78L18 58C14 52 22 45 28 51L31 54Z"/></g><g fill="none" stroke="#F7AABB" stroke-width="5" stroke-linecap="round"><path d="M17 33C18 26 22 20 28 17"/><path d="M7 30C8 19 15 11 23 7"/></g></svg></svg>
     </div>
     <div class="footer-links">
       <a href="https://www.linkedin.com/in/alexandracojanu/" target="_blank">LinkedIn</a>
